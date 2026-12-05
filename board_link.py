@@ -82,7 +82,11 @@ class Board:
         out = []
         for i, w in enumerate(windows):
             w = np.asarray(w, dtype="<i2")
-            self.s.write(frame("D", i, w.tobytes()))
+            pkt = frame("D", i, w.tobytes())
+            for off in range(0, len(pkt), 64):
+                self.s.write(pkt[off:off + 64])
+                self.s.flush()
+                time.sleep(0.001)
             kind, seq, p = self._read_frame()
             if kind != "P" or seq != i: raise IOError(f"expected prediction {i}, got {kind} {seq}")
             us, cls, n = struct.unpack("<IBB", p[4:10])
