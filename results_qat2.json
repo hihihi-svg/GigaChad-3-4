@@ -1362,7 +1362,7 @@
    "place": "flash",
    "kernel": "c",
    "cold": 0,
-   "avg_us": 3883.8,
+   "avg_us": 3883.78,
    "min_us": 3879,
    "max_us": 3886
   },
@@ -1370,8 +1370,8 @@
    "place": "flash",
    "kernel": "c",
    "cold": 1,
-   "avg_us": 3887.81,
-   "min_us": 3883,
+   "avg_us": 3887.8,
+   "min_us": 3884,
    "max_us": 3889
   },
   {
@@ -1386,15 +1386,15 @@
    "place": "flash",
    "kernel": "ansi",
    "cold": 1,
-   "avg_us": 2868.78,
+   "avg_us": 2868.79,
    "min_us": 2864,
-   "max_us": 2870
+   "max_us": 2871
   },
   {
    "place": "flash",
    "kernel": "simd",
    "cold": 0,
-   "avg_us": 2083.16,
+   "avg_us": 2083.18,
    "min_us": 2081,
    "max_us": 2089
   },
@@ -1402,7 +1402,7 @@
    "place": "flash",
    "kernel": "simd",
    "cold": 1,
-   "avg_us": 2099.57,
+   "avg_us": 2099.6,
    "min_us": 2098,
    "max_us": 2104
   },
@@ -1410,7 +1410,7 @@
    "place": "sram",
    "kernel": "c",
    "cold": 0,
-   "avg_us": 3262.61,
+   "avg_us": 3262.58,
    "min_us": 3261,
    "max_us": 3266
   },
@@ -1418,7 +1418,7 @@
    "place": "sram",
    "kernel": "c",
    "cold": 1,
-   "avg_us": 3265.59,
+   "avg_us": 3265.67,
    "min_us": 3264,
    "max_us": 3269
   },
@@ -1426,7 +1426,7 @@
    "place": "sram",
    "kernel": "ansi",
    "cold": 0,
-   "avg_us": 2241.47,
+   "avg_us": 2241.46,
    "min_us": 2240,
    "max_us": 2245
   },
@@ -1434,7 +1434,7 @@
    "place": "sram",
    "kernel": "ansi",
    "cold": 1,
-   "avg_us": 2244.26,
+   "avg_us": 2244.07,
    "min_us": 2242,
    "max_us": 2248
   },
@@ -1450,7 +1450,7 @@
    "place": "sram",
    "kernel": "simd",
    "cold": 1,
-   "avg_us": 637.75,
+   "avg_us": 637.81,
    "min_us": 634,
    "max_us": 640
   },
@@ -1458,7 +1458,7 @@
    "place": "psram",
    "kernel": "c",
    "cold": 0,
-   "avg_us": 3707.02,
+   "avg_us": 3707.06,
    "min_us": 3703,
    "max_us": 3710
   },
@@ -1466,15 +1466,15 @@
    "place": "psram",
    "kernel": "c",
    "cold": 1,
-   "avg_us": 3708.24,
-   "min_us": 3704,
-   "max_us": 3710
+   "avg_us": 3708.18,
+   "min_us": 3705,
+   "max_us": 3711
   },
   {
    "place": "psram",
    "kernel": "ansi",
    "cold": 0,
-   "avg_us": 2684.47,
+   "avg_us": 2684.53,
    "min_us": 2681,
    "max_us": 2687
   },
@@ -1482,7 +1482,7 @@
    "place": "psram",
    "kernel": "ansi",
    "cold": 1,
-   "avg_us": 2685.53,
+   "avg_us": 2685.52,
    "min_us": 2682,
    "max_us": 2688
   },
@@ -1490,7 +1490,7 @@
    "place": "psram",
    "kernel": "simd",
    "cold": 0,
-   "avg_us": 1268.55,
+   "avg_us": 1268.54,
    "min_us": 1266,
    "max_us": 1272
   },
@@ -1498,7 +1498,7 @@
    "place": "psram",
    "kernel": "simd",
    "cold": 1,
-   "avg_us": 1270.82,
+   "avg_us": 1270.73,
    "min_us": 1269,
    "max_us": 1275
   }
